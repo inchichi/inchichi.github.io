@@ -3,8 +3,8 @@
 # [한국어 안내]
 # 1. LevelPlay(ironSource) 대시보드 (https://platform.ironsrc.com/) -> Account -> app-ads.txt 이동
 # 2. 대시보드에 표시되는 실제 인증 판매자 라인을 복사해 아래 줄에 그대로 붙여넣고 커밋/푸시하세요.
-# 3. Google Play Console > 스토어 설정 > 개발자 웹사이트에 https://inchiyeon.github.io 를 등록하세요.
-#    등록 후 https://inchiyeon.github.io/app-ads.txt 로 접속해 내용이 그대로 보이면 정상입니다.
+# 3. Google Play Console > 스토어 설정 > 개발자 웹사이트에 https://inchichi.github.io 를 등록하세요.
+#    등록 후 https://inchichi.github.io/app-ads.txt 로 접속해 내용이 그대로 보이면 정상입니다.
 #
 # [English]
 # Paste the exact authorized seller lines from LevelPlay Dashboard -> Account -> app-ads.txt below.
