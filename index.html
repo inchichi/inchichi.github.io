@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Inchichi Studio — Moapong (모아퐁)</title>
+  <meta name="description" content="Official support and policy hub for Moapong (모아퐁) by Inchichi Studio." />
+  <style>
+    :root {
+      --bg-top: #e8f8fa;
+      --bg-bot: #cdeef3;
+      --card: #fbf8ee;
+      --ink: #28585e;
+      --muted: #55797f;
+      --mint: #7cd8c9;
+      --mint-dark: #4fb8a7;
+      --gold: #fbe7a2;
+      --border: #28585e24;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Pretendard", "Noto Sans KR", "Segoe UI", Roboto, sans-serif;
+      color: var(--ink);
+      background: linear-gradient(180deg, var(--bg-top) 0%, var(--bg-bot) 100%);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 24px 16px;
+    }
+    .wrap {
+      width: 100%;
+      max-width: 680px;
+      background: var(--card);
+      border: 2px solid var(--ink);
+      border-radius: 28px;
+      box-shadow: 0 18px 42px rgba(40, 88, 94, 0.14);
+      padding: 36px 28px 30px;
+      text-align: center;
+    }
+    .lang-toggle {
+      display: flex;
+      justify-content: flex-end;
+      gap: 8px;
+      margin-bottom: 12px;
+    }
+    .lang-btn {
+      border: 1.5px solid var(--ink);
+      background: #ffffff;
+      color: var(--ink);
+      border-radius: 999px;
+      padding: 5px 14px;
+      font-size: 13px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .lang-btn.active {
+      background: var(--mint);
+    }
+    .app-icon {
+      width: 116px;
+      height: 116px;
+      border-radius: 28px;
+      border: 2px solid var(--ink);
+      box-shadow: 0 8px 20px rgba(40, 88, 94, 0.16);
+      display: block;
+      margin: 4px auto 18px;
+      object-fit: cover;
+    }
+    .studio {
+      font-size: 13px;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin: 0 0 6px;
+    }
+    h1 {
+      font-size: 32px;
+      margin: 0 0 10px;
+      letter-spacing: -0.02em;
+    }
+    .desc {
+      font-size: 15.5px;
+      line-height: 1.6;
+      color: var(--muted);
+      margin: 0 auto 26px;
+      max-width: 500px;
+    }
+    .links {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 12px;
+      margin-bottom: 24px;
+    }
+    @media (min-width: 520px) {
+      .links {
+        grid-template-columns: 1fr 1fr;
+      }
+      .links .full {
+        grid-column: 1 / -1;
+      }
+    }
+    .btn {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 15px 18px;
+      border-radius: 18px;
+      border: 2px solid var(--ink);
+      text-decoration: none;
+      color: var(--ink);
+      font-weight: 800;
+      font-size: 15.5px;
+      transition: transform 0.12s ease, box-shadow 0.12s ease;
+    }
+    .btn:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 6px 14px rgba(40, 88, 94, 0.14);
+    }
+    .btn-mint { background: var(--mint); }
+    .btn-cream { background: #fffdf6; }
+    .btn-gold { background: var(--gold); }
+    .meta {
+      border-top: 1px solid var(--border);
+      padding-top: 18px;
+      font-size: 13.5px;
+      color: var(--muted);
+      line-height: 1.6;
+    }
+    .meta a {
+      color: var(--ink);
+      font-weight: 700;
+      text-decoration: none;
+      border-bottom: 1.5px solid var(--mint-dark);
+    }
+    [data-lang] { display: none; }
+    body.ko [data-lang="ko"] { display: block; }
+    body.en [data-lang="en"] { display: block; }
+    body.ko span[data-lang="ko"], body.en span[data-lang="en"] { display: inline; }
+    body.ko a[data-lang="ko"], body.en a[data-lang="en"] { display: flex; }
+  </style>
+</head>
+<body class="ko">
+  <main class="wrap">
+    <div class="lang-toggle" role="group" aria-label="Language">
+      <button type="button" class="lang-btn" id="btn-ko" onclick="setLang('ko')">한국어</button>
+      <button type="button" class="lang-btn" id="btn-en" onclick="setLang('en')">English</button>
+    </div>
+
+    <img class="app-icon" src="assets/moapong_icon.png" alt="Moapong App Icon" />
+    <p class="studio">Inchichi Studio</p>
+
+    <h1 data-lang="ko">모아퐁 (Moapong)</h1>
+    <h1 data-lang="en">Moapong</h1>
+
+    <p class="desc" data-lang="ko">
+      귀여운 바다 친구들을 합치고 100개의 퍼즐 스테이지를 탐험하는 힐링 머지 퍼즐 게임입니다.<br />
+      아래에서 개인정보처리방침, 이용약관, 고객 문의를 확인하실 수 있습니다.
+    </p>
+    <p class="desc" data-lang="en">
+      A cozy ocean merge puzzle game with 100 handcrafted puzzle stages and relaxing Free Mode.<br />
+      Find our Privacy Policy, Terms of Service, and support contact below.
+    </p>
+
+    <nav class="links" aria-label="Game policies and support">
+      <a class="btn btn-mint" href="moapong/privacy.html?lang=ko" data-lang="ko">개인정보처리방침</a>
+      <a class="btn btn-cream" href="moapong/terms.html?lang=ko" data-lang="ko">이용약관</a>
+      <a class="btn btn-gold full" href="mailto:inchichi.studio@gmail.com?subject=Moapong%20Support" data-lang="ko">
+        고객 문의 · inchichi.studio@gmail.com
+      </a>
+
+      <a class="btn btn-mint" href="moapong/privacy.html?lang=en" data-lang="en">Privacy Policy</a>
+      <a class="btn btn-cream" href="moapong/terms.html?lang=en" data-lang="en">Terms of Service</a>
+      <a class="btn btn-gold full" href="mailto:inchichi.studio@gmail.com?subject=Moapong%20Support" data-lang="en">
+        Support · inchichi.studio@gmail.com
+      </a>
+    </nav>
+
+    <footer class="meta">
+      <div>© 2026 Inchichi Studio · <a href="mailto:inchichi.studio@gmail.com">inchichi.studio@gmail.com</a></div>
+      <div style="margin-top:4px;">
+        <span data-lang="ko">Android 광고 인증 파일: </span>
+        <span data-lang="en">Authorized Sellers: </span>
+        <a href="app-ads.txt">app-ads.txt</a>
+      </div>
+    </footer>
+  </main>
+
+  <script>
+    function setLang(lang) {
+      document.body.className = lang;
+      document.documentElement.lang = lang;
+      document.getElementById('btn-ko').classList.toggle('active', lang === 'ko');
+      document.getElementById('btn-en').classList.toggle('active', lang === 'en');
+    }
+    (function init() {
+      var params = new URLSearchParams(window.location.search);
+      var q = params.get('lang');
+      if (q === 'ko' || q === 'en') { setLang(q); return; }
+      var nav = (navigator.language || 'ko').toLowerCase();
+      setLang(nav.startsWith('ko') ? 'ko' : 'en');
+    })();
+  </script>
+</body>
+</html>

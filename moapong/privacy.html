@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Moapong (모아퐁) — Privacy Policy / 개인정보처리방침</title>
+  <style>
+    :root {
+      --bg: #e8f8fa;
+      --card: #fbf8ee;
+      --ink: #28585e;
+      --muted: #4f7379;
+      --mint: #7cd8c9;
+      --mint-soft: #e2f5f2;
+      --border: #28585e22;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Pretendard", "Noto Sans KR", "Segoe UI", Roboto, sans-serif;
+      color: var(--ink);
+      background: linear-gradient(180deg, #e8f8fa 0%, #d4f0f5 100%);
+      line-height: 1.72;
+      padding: 24px 16px 48px;
+    }
+    .container {
+      max-width: 780px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 2px solid var(--ink);
+      border-radius: 26px;
+      box-shadow: 0 16px 38px rgba(40, 88, 94, 0.12);
+      padding: 28px 26px 36px;
+    }
+    .topbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-bottom: 18px;
+      padding-bottom: 14px;
+      border-bottom: 1px solid var(--border);
+    }
+    .back {
+      text-decoration: none;
+      color: var(--ink);
+      font-weight: 700;
+      font-size: 14px;
+      background: #fffdf6;
+      border: 1.5px solid var(--ink);
+      border-radius: 999px;
+      padding: 6px 14px;
+    }
+    .lang-toggle { display: flex; gap: 8px; }
+    .lang-btn {
+      border: 1.5px solid var(--ink);
+      background: #ffffff;
+      color: var(--ink);
+      border-radius: 999px;
+      padding: 6px 14px;
+      font-size: 13px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .lang-btn.active { background: var(--mint); }
+    h1 { font-size: 26px; margin: 6px 0 4px; letter-spacing: -0.02em; }
+    .subtitle { font-size: 13.5px; color: var(--muted); margin: 0 0 22px; }
+    h2 {
+      font-size: 18px;
+      margin: 26px 0 10px;
+      padding-left: 10px;
+      border-left: 4px solid var(--mint);
+    }
+    p, li { font-size: 15px; color: var(--ink); }
+    ul { padding-left: 20px; margin: 8px 0; }
+    li { margin-bottom: 6px; }
+    .box {
+      background: var(--mint-soft);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 14px 16px;
+      margin: 14px 0;
+      font-size: 14.5px;
+    }
+    a { color: #196b75; font-weight: 700; }
+    footer {
+      margin-top: 30px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      font-size: 13px;
+      color: var(--muted);
+    }
+    [data-lang] { display: none; }
+    body.ko section[data-lang="ko"], body.en section[data-lang="en"] { display: block; }
+    body.ko a[data-lang="ko"], body.en a[data-lang="en"] { display: inline-block; }
+  </style>
+</head>
+<body class="ko">
+  <div class="container">
+    <div class="topbar">
+      <a class="back" href="../index.html?lang=ko" data-lang="ko">← 홈으로</a>
+      <a class="back" href="../index.html?lang=en" data-lang="en">← Home</a>
+      <div class="lang-toggle" role="group" aria-label="Language">
+        <button type="button" class="lang-btn" id="btn-ko" onclick="setLang('ko')">한국어</button>
+        <button type="button" class="lang-btn" id="btn-en" onclick="setLang('en')">English</button>
+      </div>
+    </div>
+
+    <!-- KOREAN -->
+    <section data-lang="ko">
+      <h1>모아퐁(Moapong) 개인정보처리방침</h1>
+      <p class="subtitle">운영자: Inchichi Studio · 시행일: 2026년 12월 27일</p>
+
+      <div class="box">
+        <strong>요약:</strong> 모아퐁(Moapong)은 별도 회원가입 없이 이용할 수 있으며, 개발자가 이름·전화번호·주소 등 직접 식별 가능한 개인정보를 수집하거나 자체 서버에 저장하지 않습니다. 다만 광고 제공, 인앱 결제 처리 및 앱 안정성 개선을 위해 신뢰할 수 있는 제3자 SDK(Unity, Google Play)가 최소한의 기술 정보를 처리할 수 있습니다.
+      </div>
+
+      <h2>1. 개발자가 직접 수집하는 정보 및 기기 내 저장</h2>
+      <ul>
+        <li>게임 진행도(클리어한 스테이지, 별, 진주, 도감, 설정 등)는 사용자의 기기 내부에만 저장됩니다(<code>moapong_progress.json</code>).</li>
+        <li>모아퐁은 회원가입, 로그인, 자체 클라우드 서버 업로드를 요구하지 않습니다.</li>
+        <li>사용자가 고객 문의를 위해 이메일(<code>inchichi.studio@gmail.com</code>)을 보내는 경우, 문의 답변 목적으로만 이메일 주소와 문의 내용을 확인하며 답변 완료 후 불필요한 정보는 보관하지 않습니다.</li>
+      </ul>
+
+      <h2>2. 제3자 SDK 및 처리 항목</h2>
+      <p>모아퐁은 서비스 제공과 수익화, 오류 개선을 위해 아래 제3자 서비스를 사용합니다. 각 서비스의 정보 처리는 해당 제공자의 개인정보처리방침을 따릅니다.</p>
+      <ul>
+        <li><strong>Unity LevelPlay (ironSource) 및 Unity Ads (광고 제공):</strong> 광고 송출, 노출 빈도 제한, 부정 클릭 방지 및 성과 측정을 위해 광고 ID(GAID), 대략적인 국가/지역, 기기 모델, OS 버전, 앱 상호작용 정보 등을 처리할 수 있습니다.<br />
+          정책 확인: <a href="https://unity.com/legal/privacy-policy" target="_blank" rel="noopener">Unity 개인정보처리방침</a></li>
+        <li><strong>Google Play 결제 / Unity IAP (인앱 결제):</strong> 유료 상품 결제는 Google Play를 통해 안전하게 처리됩니다. 개발자는 신용카드 번호 등 결제 민감 정보를 수집하거나 저장하지 않습니다.<br />
+          정책 확인: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google 개인정보처리방침</a></li>
+        <li><strong>Unity Cloud Diagnostics (오류 및 크래시 진단):</strong> 앱 강제 종료 및 버그 수정을 위해 비식별 크래시 로그, 기기 모델, OS 버전, 앱 버전, 현재 게임 모드·스테이지 번호·언어 설정 등 개인을 식별할 수 없는 진단 정보를 처리할 수 있습니다.</li>
+      </ul>
+
+      <h2>3. 광고 ID 재설정 및 맞춤형 광고 거부</h2>
+      <p>사용자는 언제든지 Android 기기 설정에서 광고 ID를 재설정하거나 삭제할 수 있습니다.</p>
+      <ul>
+        <li>Android 기기: <strong>설정 → Google → 광고</strong> (기기 제조사·OS 버전에 따라 경로가 다를 수 있음)</li>
+      </ul>
+
+      <h2>4. 아동의 개인정보 보호</h2>
+      <p>모아퐁은 만 13세 미만(또는 거주 국가 법령상 아동 기준)의 개인정보를 고의로 수집하지 않습니다. 아동의 정보가 부적절하게 처리된 것으로 판단되는 경우 아래 이메일로 연락해 주시면 신속히 조치하겠습니다.</p>
+
+      <h2>5. 정보 삭제 및 문의처</h2>
+      <p>기기 내 저장된 게임 데이터는 앱 삭제 또는 기기 앱 데이터 초기화를 통해 즉시 삭제할 수 있습니다. 개인정보 처리, 데이터 삭제 요청 또는 문의 사항은 아래로 연락해 주세요.</p>
+      <ul>
+        <li>개발자 / 스튜디오: <strong>Inchichi Studio</strong></li>
+        <li>이메일: <a href="mailto:inchichi.studio@gmail.com">inchichi.studio@gmail.com</a></li>
+      </ul>
+
+      <h2>6. 방침의 변경</h2>
+      <p>법령, 스토어 정책 또는 앱 기능 변경에 따라 본 개인정보처리방침이 수정될 수 있으며, 변경 시 본 페이지에 최신 시행일과 함께 게시합니다.</p>
+    </section>
+
+    <!-- ENGLISH -->
+    <section data-lang="en">
+      <h1>Moapong Privacy Policy</h1>
+      <p class="subtitle">Developer: Inchichi Studio · Effective Date: December 27, 2026</p>
+
+      <div class="box">
+        <strong>Summary:</strong> Moapong requires no account or sign-up. Inchichi Studio does not directly collect or store personally identifiable information such as your name, phone number, or home address on our own servers. Trusted third-party SDKs (Unity and Google Play) may process limited technical data to deliver ads, process in-app purchases, and diagnose app crashes.
+      </div>
+
+      <h2>1. Information Stored on Your Device</h2>
+      <ul>
+        <li>Your game progress (cleared stages, pearls, encyclopedia discoveries, audio/language preferences) is saved locally on your device only (<code>moapong_progress.json</code>).</li>
+        <li>Moapong does not require registration, login, or uploading personal data to our own servers.</li>
+        <li>If you contact us by email (<code>inchichi.studio@gmail.com</code>), your email address and message are used solely to respond to your inquiry and are not retained longer than necessary.</li>
+      </ul>
+
+      <h2>2. Third-Party SDKs and Data Processing</h2>
+      <p>Moapong integrates the following third-party services. Their collection and processing are governed by their respective privacy policies:</p>
+      <ul>
+        <li><strong>Unity LevelPlay (ironSource) &amp; Unity Ads (Advertising):</strong> May process your Advertising ID (GAID), IP-derived coarse region/country, device model, OS version, and ad interaction data for ad delivery, frequency capping, fraud prevention, and measurement.<br />
+          Policy: <a href="https://unity.com/legal/privacy-policy" target="_blank" rel="noopener">Unity Privacy Policy</a></li>
+        <li><strong>Google Play Billing / Unity IAP (In-App Purchases):</strong> All payments are processed securely by Google Play. We never receive or store your payment card or bank details.<br />
+          Policy: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a></li>
+        <li><strong>Unity Cloud Diagnostics (Crash Reporting):</strong> May collect anonymized crash stack traces, device model, OS version, app version, and non-PII gameplay context (mode, stage number, language) solely to identify and fix bugs.</li>
+      </ul>
+
+      <h2>3. Advertising ID Controls</h2>
+      <p>You can reset or delete your Android Advertising ID at any time in your device settings:</p>
+      <ul>
+        <li>Android: <strong>Settings → Google → Ads</strong> (exact path may vary by device model and OS version)</li>
+      </ul>
+
+      <h2>4. Children's Privacy</h2>
+      <p>Inchichi Studio does not knowingly collect personal information from children under 13 (or the applicable minimum age in your jurisdiction). If you believe a child's personal information has been processed inappropriately, please contact us so we can address it promptly.</p>
+
+      <h2>5. Data Deletion &amp; Contact</h2>
+      <p>Local game data can be deleted at any time by clearing app storage or uninstalling Moapong. For privacy inquiries or requests regarding your information, please contact:</p>
+      <ul>
+        <li>Developer / Studio: <strong>Inchichi Studio</strong></li>
+        <li>Email: <a href="mailto:inchichi.studio@gmail.com">inchichi.studio@gmail.com</a></li>
+      </ul>
+
+      <h2>6. Changes to This Policy</h2>
+      <p>We may update this Privacy Policy to reflect changes in legal requirements, store policies, or game features. Updates will be posted on this page with the revised effective date.</p>
+    </section>
+
+    <footer>
+      © 2026 Inchichi Studio · <a href="terms.html">Terms of Service / 이용약관</a> · <a href="mailto:inchichi.studio@gmail.com">inchichi.studio@gmail.com</a>
+    </footer>
+  </div>
+
+  <script>
+    function setLang(lang) {
+      document.body.className = lang;
+      document.documentElement.lang = lang;
+      document.getElementById('btn-ko').classList.toggle('active', lang === 'ko');
+      document.getElementById('btn-en').classList.toggle('active', lang === 'en');
+    }
+    (function init() {
+      var params = new URLSearchParams(window.location.search);
+      var q = params.get('lang');
+      if (q === 'ko' || q === 'en') { setLang(q); return; }
+      var nav = (navigator.language || 'ko').toLowerCase();
+      setLang(nav.startsWith('ko') ? 'ko' : 'en');
+    })();
+  </script>
+</body>
+</html>
