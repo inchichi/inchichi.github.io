@@ -110,92 +110,112 @@
     <!-- KOREAN -->
     <section data-lang="ko">
       <h1>모아퐁(Moapong) 개인정보처리방침</h1>
-      <p class="subtitle">운영자: Inchichi Studio · 시행일: 2026년 12월 27일</p>
+      <p class="subtitle">운영자: Inchichi Studio · 시행일: 2026년 12월 28일</p>
 
       <div class="box">
-        <strong>요약:</strong> 모아퐁(Moapong)은 별도 회원가입 없이 이용할 수 있으며, 개발자가 이름·전화번호·주소 등 직접 식별 가능한 개인정보를 수집하거나 자체 서버에 저장하지 않습니다. 다만 광고 제공, 인앱 결제 처리 및 앱 안정성 개선을 위해 신뢰할 수 있는 제3자 SDK(Unity, Google Play)가 최소한의 기술 정보를 처리할 수 있습니다.
+        <strong>요약:</strong> 모아퐁(Moapong)은 별도 회원가입 없이 전연령이 이용할 수 있으며, 개발자가 이름·전화번호·주소 등 직접 식별 가능한 개인정보를 자체 서버에 수집·저장하지 않습니다. 첫 실행 중립 연령 확인을 통해 아동 이용자에게는 광고 ID(AAID) 및 통계 수집을 전면 차단하고 가족 자체 인증 광고 SDK의 비맞춤형 광고만 제공합니다.
       </div>
 
-      <h2>1. 개발자가 직접 수집하는 정보 및 기기 내 저장</h2>
+      <h2>1. 기기 내 저장 및 Android 자동 백업(Auto Backup)</h2>
       <ul>
         <li>게임 진행도(클리어한 스테이지, 별, 진주, 도감, 설정 등)는 사용자의 기기 내부에만 저장됩니다(<code>moapong_progress.json</code>).</li>
-        <li>모아퐁은 회원가입, 로그인, 자체 클라우드 서버 업로드를 요구하지 않습니다.</li>
-        <li>사용자가 고객 문의를 위해 이메일(<code>inchichi.studio@gmail.com</code>)을 보내는 경우, 문의 답변 목적으로만 이메일 주소와 문의 내용을 확인하며 답변 완료 후 불필요한 정보는 보관하지 않습니다.</li>
+        <li>기기 변경·재설치 시 원활한 복구를 위해 Google의 <strong>Android Auto Backup</strong> 기능을 통해 위 로컬 진행 파일이 사용자의 개인 Google 계정 백업 공간에 암호화 백업될 수 있습니다. 이 기능은 Android 기기 설정(<strong>설정 → Google → 백업</strong>)에서 언제든지 끄거나 관리할 수 있습니다.</li>
+        <li>모아퐁은 회원가입, 로그인 또는 자체 클라우드 서버 업로드를 요구하지 않습니다.</li>
+        <li>고객 문의 이메일(<code>inchichi.studio@gmail.com</code>)로 연락하시는 경우, 답변 목적으로만 이메일 주소와 문의 내용을 확인하며 답변 완료 후 불필요한 정보는 보관하지 않습니다.</li>
       </ul>
 
-      <h2>2. 제3자 SDK 및 처리 항목</h2>
-      <p>모아퐁은 서비스 제공과 수익화, 오류 개선을 위해 아래 제3자 서비스를 사용합니다. 각 서비스의 정보 처리는 해당 제공자의 개인정보처리방침을 따릅니다.</p>
+      <h2>2. 전연령 혼합 타겟 및 중립 연령 확인</h2>
       <ul>
-        <li><strong>Unity LevelPlay (ironSource) 및 Unity Ads (광고 제공):</strong> 광고 송출, 노출 빈도 제한, 부정 클릭 방지 및 성과 측정을 위해 광고 ID(GAID), 대략적인 국가/지역, 기기 모델, OS 버전, 앱 상호작용 정보 등을 처리할 수 있습니다.<br />
-          정책 확인: <a href="https://unity.com/legal/privacy-policy" target="_blank" rel="noopener">Unity 개인정보처리방침</a></li>
-        <li><strong>Google Play 결제 / Unity IAP (인앱 결제):</strong> 유료 상품 결제는 Google Play를 통해 안전하게 처리됩니다. 개발자는 신용카드 번호 등 결제 민감 정보를 수집하거나 저장하지 않습니다.<br />
-          정책 확인: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google 개인정보처리방침</a></li>
-        <li><strong>Unity Cloud Diagnostics (오류 및 크래시 진단):</strong> 앱 강제 종료 및 버그 수정을 위해 비식별 크래시 로그, 기기 모델, OS 버전, 앱 버전, 현재 게임 모드·스테이지 번호·언어 설정 등 개인을 식별할 수 없는 진단 정보를 처리할 수 있습니다.</li>
+        <li>첫 설치 실행 시 광고·분석 SDK 초기화 전에 <strong>중립 출생연도 확인 화면</strong>을 표시합니다.</li>
+        <li>거주 국가/언어의 법정 아동 기준(대한민국 만 14세 미만, EEA/영국/스위스 만 16세 미만, 미국·기타 지역 만 13세 미만) 충족 여부만 메모리에서 판별한 뒤, <strong>입력하신 출생연도 원문은 즉시 폐기</strong>하며 기기나 서버 어디에도 저장·전송하지 않습니다(<code>아동 여부 플래그</code>만 로컬 보관).</li>
+        <li>아동 또는 연령 미확정 이용자에게는 <strong>광고 ID(AAID) 접근 차단</strong>, <strong>Unity 통계(텔레메트리) 수집 전면 비활성화</strong>, <strong>Google Play 가족 자체 인증 광고 SDK의 비맞춤형·전연령 광고</strong>만 적용합니다.</li>
       </ul>
 
-      <h2>3. 광고 ID 재설정 및 맞춤형 광고 거부</h2>
-      <p>사용자는 언제든지 Android 기기 설정에서 광고 ID를 재설정하거나 삭제할 수 있습니다.</p>
+      <h2>3. 제3자 SDK 및 처리 항목</h2>
+      <p>모아퐁은 서비스 제공, 수익화, 동의 관리 및 품질 개선을 위해 아래 제3자 서비스를 사용합니다. 각 서비스의 정보 처리는 해당 제공자의 개인정보처리방침을 따릅니다.</p>
+      <ul>
+        <li><strong>Unity LevelPlay (ironSource) 및 Unity Ads (광고 제공):</strong> 광고 송출, 노출 빈도 제한, 부정 클릭 방지 및 성과 측정을 위해 기기 모델, OS 버전, 대략적인 국가/지역 및 (비아동 이용자에 한해) 광고 ID(GAID)·상호작용 정보를 처리할 수 있습니다.<br />
+          정책 확인: <a href="https://unity.com/legal/privacy-policy" target="_blank" rel="noopener">Unity 개인정보처리방침</a></li>
+        <li><strong>Google UMP (User Messaging Platform, 유럽 EEA/영국/스위스 동의 관리):</strong> 유럽 지역 이용자의 GDPR/TCF v2.2 광고 동의 상태를 확인하고 수집합니다. 해당 지역 이용자는 언제든지 앱 내 <strong>설정 → 개인정보 설정(Privacy Options)</strong>에서 동의를 변경하거나 철회할 수 있습니다.<br />
+          정책 확인: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google 개인정보처리방침</a></li>
+        <li><strong>Google Play 결제 / Unity IAP (인앱 결제 및 영수증 검증):</strong> 유료 상품 결제는 Google Play에서 안전하게 처리되며, 개발자는 카드 번호 등 민감 결제 정보를 저장하지 않습니다. 비정상 결제 위변조 방지를 위해 기기 내 로컬 RSA 영수증 검증을 수행합니다.<br />
+          정책 확인: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google 개인정보처리방침</a></li>
+        <li><strong>Unity Insights Events &amp; Cloud Diagnostics (비아동 게임플레이 통계 및 오류 진단):</strong> 성인/비아동(법정 연령 이상) 확인 이용자에 한해 익명 세션 기반 밸런스·안정성 지표(스테이지 클리어/이탈, 부스터 사용, 비식별 크래시 로그 등)를 처리합니다. <strong>아동 이용자에 대해서는 수집·초기화를 전면 차단</strong>합니다.</li>
+      </ul>
+
+      <h2>4. 광고 ID 재설정 및 맞춤형 광고 관리</h2>
+      <p>비아동 이용자는 Android 기기 설정에서 언제든지 광고 ID를 재설정하거나 삭제할 수 있으며, EEA/영국/스위스 이용자는 앱 내 <strong>설정 → 개인정보 설정</strong>에서 동의 상태를 수정할 수 있습니다.</p>
       <ul>
         <li>Android 기기: <strong>설정 → Google → 광고</strong> (기기 제조사·OS 버전에 따라 경로가 다를 수 있음)</li>
       </ul>
 
-      <h2>4. 아동의 개인정보 보호</h2>
-      <p>모아퐁은 만 13세 미만(또는 거주 국가 법령상 아동 기준)의 개인정보를 고의로 수집하지 않습니다. 아동의 정보가 부적절하게 처리된 것으로 판단되는 경우 아래 이메일로 연락해 주시면 신속히 조치하겠습니다.</p>
+      <h2>5. 아동의 개인정보 보호</h2>
+      <p>모아퐁은 만 13세 미만(대한민국 만 14세 미만, EEA/영국/스위스 만 16세 미만) 아동의 개인정보를 고의로 수집하지 않습니다. 아동의 정보가 부적절하게 처리된 것으로 판단되는 경우 아래 이메일로 연락해 주시면 신속히 확인·조치하겠습니다.</p>
 
-      <h2>5. 정보 삭제 및 문의처</h2>
-      <p>기기 내 저장된 게임 데이터는 앱 삭제 또는 기기 앱 데이터 초기화를 통해 즉시 삭제할 수 있습니다. 개인정보 처리, 데이터 삭제 요청 또는 문의 사항은 아래로 연락해 주세요.</p>
+      <h2>6. 정보 삭제 및 문의처</h2>
+      <p>기기 내 저장된 게임 데이터는 앱 삭제 또는 앱 데이터 초기화로 즉시 삭제할 수 있으며, Android 자동 백업 데이터는 기기 Google 백업 설정에서 관리·삭제할 수 있습니다.</p>
       <ul>
         <li>개발자 / 스튜디오: <strong>Inchichi Studio</strong></li>
         <li>이메일: <a href="mailto:inchichi.studio@gmail.com">inchichi.studio@gmail.com</a></li>
       </ul>
 
-      <h2>6. 방침의 변경</h2>
+      <h2>7. 방침의 변경</h2>
       <p>법령, 스토어 정책 또는 앱 기능 변경에 따라 본 개인정보처리방침이 수정될 수 있으며, 변경 시 본 페이지에 최신 시행일과 함께 게시합니다.</p>
     </section>
 
     <!-- ENGLISH -->
     <section data-lang="en">
       <h1>Moapong Privacy Policy</h1>
-      <p class="subtitle">Developer: Inchichi Studio · Effective Date: December 27, 2026</p>
+      <p class="subtitle">Developer: Inchichi Studio · Effective Date: December 28, 2026</p>
 
       <div class="box">
-        <strong>Summary:</strong> Moapong requires no account or sign-up. Inchichi Studio does not directly collect or store personally identifiable information such as your name, phone number, or home address on our own servers. Trusted third-party SDKs (Unity and Google Play) may process limited technical data to deliver ads, process in-app purchases, and diagnose app crashes.
+        <strong>Summary:</strong> Moapong is a mixed-audience puzzle game that requires no account or sign-up. Inchichi Studio does not directly collect personally identifiable information such as your name, phone number, or home address on our own servers. On first launch, a neutral age screen ensures child users receive non-personalized, family-certified ads with Advertising ID (AAID) and gameplay telemetry fully disabled.
       </div>
 
-      <h2>1. Information Stored on Your Device</h2>
+      <h2>1. Local Save Data &amp; Android Auto Backup</h2>
       <ul>
-        <li>Your game progress (cleared stages, pearls, encyclopedia discoveries, audio/language preferences) is saved locally on your device only (<code>moapong_progress.json</code>).</li>
+        <li>Your game progress (cleared stages, pearls, encyclopedia discoveries, audio/language preferences) is stored locally on your device (<code>moapong_progress.json</code>).</li>
+        <li>To help restore progress when switching devices or reinstalling, Moapong enables Google's <strong>Android Auto Backup</strong>, which may back up this local progress file to your personal Google account backup storage. You can disable or manage Auto Backup anytime in Android settings (<strong>Settings → Google → Backup</strong>).</li>
         <li>Moapong does not require registration, login, or uploading personal data to our own servers.</li>
         <li>If you contact us by email (<code>inchichi.studio@gmail.com</code>), your email address and message are used solely to respond to your inquiry and are not retained longer than necessary.</li>
       </ul>
 
-      <h2>2. Third-Party SDKs and Data Processing</h2>
-      <p>Moapong integrates the following third-party services. Their collection and processing are governed by their respective privacy policies:</p>
+      <h2>2. Mixed-Audience Neutral Age Check</h2>
       <ul>
-        <li><strong>Unity LevelPlay (ironSource) &amp; Unity Ads (Advertising):</strong> May process your Advertising ID (GAID), IP-derived coarse region/country, device model, OS version, and ad interaction data for ad delivery, frequency capping, fraud prevention, and measurement.<br />
-          Policy: <a href="https://unity.com/legal/privacy-policy" target="_blank" rel="noopener">Unity Privacy Policy</a></li>
-        <li><strong>Google Play Billing / Unity IAP (In-App Purchases):</strong> All payments are processed securely by Google Play. We never receive or store your payment card or bank details.<br />
-          Policy: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a></li>
-        <li><strong>Unity Cloud Diagnostics (Crash Reporting):</strong> May collect anonymized crash stack traces, device model, OS version, app version, and non-PII gameplay context (mode, stage number, language) solely to identify and fix bugs.</li>
+        <li>On first launch, before any ad or analytics SDK initializes, Moapong presents a <strong>neutral birth-year selector</strong>.</li>
+        <li>We evaluate whether you meet the local statutory age threshold (under 14 in South Korea, under 16 in EEA/UK/Switzerland, under 13 in the US and other regions) in memory and <strong>immediately discard the birth year</strong>. The birth year is never stored or transmitted anywhere (only a boolean child/non-child flag is kept locally).</li>
+        <li>For child or unknown-age users, Moapong strictly <strong>disables Advertising ID (AAID) access</strong>, <strong>disables Unity telemetry/analytics initialization</strong>, and serves only <strong>non-personalized ads from Google Play Families Self-Certified Ads SDKs</strong>.</li>
       </ul>
 
-      <h2>3. Advertising ID Controls</h2>
-      <p>You can reset or delete your Android Advertising ID at any time in your device settings:</p>
+      <h2>3. Third-Party SDKs and Data Processing</h2>
+      <p>Moapong integrates the following third-party services. Their data handling is governed by their respective privacy policies:</p>
+      <ul>
+        <li><strong>Unity LevelPlay (ironSource) &amp; Unity Ads (Advertising):</strong> May process device model, OS version, IP-derived coarse country/region, and (for non-child users only) Advertising ID (GAID) and ad interaction data for delivery, frequency capping, fraud prevention, and measurement.<br />
+          Policy: <a href="https://unity.com/legal/privacy-policy" target="_blank" rel="noopener">Unity Privacy Policy</a></li>
+        <li><strong>Google UMP (User Messaging Platform — EEA/UK/CH Consent):</strong> Manages GDPR / IAB TCF v2.2 consent preferences for users in the EEA, UK, and Switzerland. Eligible users can update or withdraw consent anytime via <strong>Settings → Privacy Options</strong> in the app.<br />
+          Policy: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a></li>
+        <li><strong>Google Play Billing / Unity IAP (In-App Purchases):</strong> All payments are processed securely by Google Play. We never receive or store payment card details. Local RSA receipt verification runs on-device to prevent tampering.<br />
+          Policy: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a></li>
+        <li><strong>Unity Insights Events &amp; Cloud Diagnostics (Non-Child Telemetry &amp; Crash Diagnostics):</strong> For confirmed non-child users only, collects anonymous session-based gameplay balance metrics (stage clear/quit, booster usage, anonymized crash traces). <strong>Completely disabled and uninitialized for child users.</strong></li>
+      </ul>
+
+      <h2>4. Advertising ID &amp; Privacy Controls</h2>
+      <p>Non-child users can reset or delete their Android Advertising ID anytime in device settings. Users in the EEA, UK, and Switzerland can revisit consent preferences inside the app via <strong>Settings → Privacy Options</strong>.</p>
       <ul>
         <li>Android: <strong>Settings → Google → Ads</strong> (exact path may vary by device model and OS version)</li>
       </ul>
 
-      <h2>4. Children's Privacy</h2>
-      <p>Inchichi Studio does not knowingly collect personal information from children under 13 (or the applicable minimum age in your jurisdiction). If you believe a child's personal information has been processed inappropriately, please contact us so we can address it promptly.</p>
+      <h2>5. Children's Privacy</h2>
+      <p>Inchichi Studio does not knowingly collect personal information from children (under 13 in the US/global default, under 14 in South Korea, under 16 in EEA/UK/Switzerland). If you believe a child's personal information has been processed inappropriately, please contact us so we can address it promptly.</p>
 
-      <h2>5. Data Deletion &amp; Contact</h2>
-      <p>Local game data can be deleted at any time by clearing app storage or uninstalling Moapong. For privacy inquiries or requests regarding your information, please contact:</p>
+      <h2>6. Data Deletion &amp; Contact</h2>
+      <p>Local game data can be deleted anytime by clearing app storage or uninstalling Moapong, and Google Auto Backup copies can be managed or deleted in your Android backup settings. For privacy inquiries or requests, please contact:</p>
       <ul>
         <li>Developer / Studio: <strong>Inchichi Studio</strong></li>
         <li>Email: <a href="mailto:inchichi.studio@gmail.com">inchichi.studio@gmail.com</a></li>
       </ul>
 
-      <h2>6. Changes to This Policy</h2>
+      <h2>7. Changes to This Policy</h2>
       <p>We may update this Privacy Policy to reflect changes in legal requirements, store policies, or game features. Updates will be posted on this page with the revised effective date.</p>
     </section>
 
