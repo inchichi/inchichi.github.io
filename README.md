@@ -1,4 +1,4 @@
-# Inchichi Studio 공식 GitHub Pages 사이트 (`https://inchichi.github.io`)
+# Chichi Studio 공식 GitHub Pages 사이트 (`https://inchichi.github.io`)
 
 모아퐁(Moapong) Google Play 출시에 필요한 **개인정보처리방침 · 이용약관 · `app-ads.txt` · 문의 페이지** 세트입니다.
 
